@@ -24,12 +24,10 @@ int main() {
 
     //task 2 Get the number of students from the user, ensuring it is within the valid range
     // if it is not within the valid range, prompt the user again
-    do {
+    num_student = stoi(input("Enter number of student : "));
+    while (num_student < 0 || num_student > MAX_STUDENTS) {
         num_student = stoi(input("Enter number of student : "));
-        if (num_student > 10) {
-            cout << "To much student\n";
-        }
-    } while (MAX_STUDENTS < num_student);
+    }
     
     //task 3 Use function to read student data from the user
     readStudentData(student_id, student_score, num_student);
