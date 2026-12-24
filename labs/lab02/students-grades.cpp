@@ -16,6 +16,7 @@ void printStudentData(const int studentID[], const double studentScore[], const 
 
 int main() {
     const int MAX_STUDENTS{10};
+    int student_info [];
     //task 1 Declare arrays to store student IDs, scores, and grades
     
     //task 2 Get the number of students from the user, ensuring it is within the valid range

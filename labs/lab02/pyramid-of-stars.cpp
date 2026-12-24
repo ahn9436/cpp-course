@@ -7,12 +7,14 @@ using namespace std;
     file: pyramid-of-stars.cpp
     Date: 
 */
-int main() {
+string input(string prompt);
+
+int main() {  
     // Number of rows in the pyramid 
     // task 1 Get the number of rows from the user
     int rows {};
+    rows = stoi(input("Enter number of row: "));
     // task 2 Print the pyramid of stars based on the number of rows
-
     /* algorithms:
         1. Loop through each row from 1 to the number of rows.
         2. For each row, print spaces before the asterisks. 
@@ -20,8 +22,19 @@ int main() {
         3. Print the asterisks for the current row. The number of asterisks is 2 * current row number - 1.
         4. Move to the next line after printing each row.
     */
-  
-    
-
+    for (int i = 1; i < rows+1; i++) {
+        cout << string(rows-i, ' ');
+        for (int d = 1; d < i+1; d++) {
+            cout << "*" << " ";
+        }
+        cout << "\n";
+    }
   return 0;
+}
+
+string input(string prompt) {
+        string value;
+        cout << prompt;
+        getline(cin, value);
+        return value;
 }
